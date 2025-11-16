@@ -3,8 +3,8 @@ import os
 import time
 from dotenv import load_dotenv
 
-# Load environment variables
-load_dotenv()
+# Load environment variables from env/ directory
+load_dotenv(dotenv_path='env/.env')
 
 # Add the current directory to Python path
 current_dir = os.path.dirname(os.path.abspath(__file__))

@@ -2,7 +2,7 @@ import os
 import requests
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(dotenv_path='../env/.env')
 
 class AlertSystem:
     def __init__(self):

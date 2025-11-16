@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(dotenv_path='../env/.env')
 
 # Your Infura ID (may not be working)
 INFURA_PROJECT_ID = os.getenv('INFURA_PROJECT_ID', 'deb071b91dcf4596b2358f9e2446603c')
