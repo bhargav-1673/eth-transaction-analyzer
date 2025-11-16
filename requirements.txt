@@ -8,7 +8,7 @@ python-dotenv==1.0.0
 # Web dashboard
 streamlit==1.28.0
 plotly==5.15.0
-pandas==2.1.0
+pandas==2.2.0
 
 # Advanced features
 scikit-learn==1.3.0          # ML anomaly detection
